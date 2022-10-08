@@ -43,7 +43,7 @@ Added features in comparison to the original EP4CE10 module include:
 
 ### T35 FPGA Module Image ###
 
-![picture alt](Docs/T35_FPGA_Module.jpg "T35_FPGA_Module")
+![T35_FPGA_Module](Docs/T35_FPGA_Module.jpg)
 
 ### T35 FPGA Module Features Diagram ###
 
